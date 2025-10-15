@@ -1,0 +1,143 @@
+.product-filter-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .filters {
+    background: #e8f3f1;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    label {
+      font-size: 14px;
+      color: #333;
+      margin-bottom: 4px;
+    }
+
+    input[type="text"],
+    select {
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      background: white;
+      width: 100%;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      margin: 10px 0;
+    }
+
+    .range-values {
+      display: flex;
+      justify-content: space-between;
+      color: #666;
+      font-size: 12px;
+    }
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .product-card {
+    background: #e8f3f1;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow: hidden;
+
+    .image-container {
+      width: 200px;
+      height: 200px;
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden; 
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        
+      }
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: 500;
+      color: #333;
+      margin: 0;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 6px;
+      padding: 8px;
+    }
+
+    .category {
+      font-size: 14px;
+      color: #666;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 6px;
+      padding: 8px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 6px;
+      padding: 8px;
+    }
+
+    .rating {
+      display: flex;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: 6px;
+      padding: 8px;
+
+      .star {
+        color: #ffd700;
+        font-size: 16px;
+      }
+    }
+  }
+
+  .error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  .no-products {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: 8px;
+    color: #666;
+    font-size: 18px;
+  }
+} 
